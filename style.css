@@ -1,0 +1,124 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    color: #222;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #0005;
+}
+
+h1, p {
+    text-align: center;
+}
+
+h1 {
+    color: #243b55;
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+textarea, input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #243b55;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #42678f;
+}
+
+#result, #attackResult {
+    background: #eef2f7;
+    color: #222;
+    padding: 15px;
+    border-radius: 7px;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+#attackResult {
+    max-height: 250px;
+    overflow-y: auto;
+}.security-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #eef2f7;
+    color: #243b55;
+    border-radius: 10px;
+}
+
+.security-section h2 {
+    color: #243b55;
+}
+
+.security-section li {
+    line-height: 1.7;
+}
+button {
+    transition: 0.3s;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: #42678f;
+}
+
+.container {
+    max-width: 750px;
+}
+
+.security-section {
+    line-height: 1.7;
+}
+
+h2 {
+    border-bottom: 2px solid #42678f;
+    padding-bottom: 8px;
+}
+

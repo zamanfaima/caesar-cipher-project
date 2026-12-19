@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caesar Cipher Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Caesar Cipher</h1>
+        <p>Encryption and Decryption Tool</p>
+
+        <label>Enter Your Message:</label>
+        <textarea id="message" placeholder="Write your message here..."></textarea>
+
+        <label>Enter Shift Key (1-25):</label>
+        <input type="number" id="shift" min="1" max="25" value="3">
+
+        <div class="buttons">
+            <button onclick="encrypt()">Encrypt</button>
+            <button onclick="decrypt()">Decrypt</button>
+            <button onclick="bruteForce()">Brute Force</button>
+            <button onclick="frequencyAnalysis()">Frequency Analysis</button>
+        </div>
+
+        <h3>Result:</h3>
+        <div id="result">Your result will appear here.</div>
+
+        <h3>Brute Force Results:</h3>
+        <div id="attackResult"></div>
+        <h3>Frequency Analysis Results:</h3>
+        <div id="frequencyResult"></div>
+    </div>
+    <div class="security-section">
+        <h2>About Caesar Cipher</h2>
+        <p>Caesar Cipher is a substitution encryption technique.</p>
+
+        <h2>Limitations</h2>
+        <ul>
+            <li>Only 25 possible shift keys.</li>
+            <li>Easy to break using brute force.</li>
+            <li>Vulnerable to frequency analysis.</li>
+        </ul>
+
+        <h2>Security Attacks</h2>
+        <ul>
+            <li>Brute Force Attack</li>
+            <li>Frequency Analysis Attack</li>
+            <li>Known Plaintext Attack</li>
+        </ul>
+
+        <h2>Countermeasures</h2>
+        <ul>
+            <li>Use modern encryption algorithms.</li>
+            <li>Protect secret keys.</li>
+        </ul>
+
+        <h2>Real-Life Applications</h2>
+        <ul>
+            <li>Educational cryptography projects.</li>
+            <li>Learning encryption concepts.</li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    
